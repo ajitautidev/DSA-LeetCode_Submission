@@ -33,3 +33,15 @@ Each solution represents another step towards improving my coding skills and mas
 ⭐ If you find this repository useful, consider giving it a star!
 
   **Keep Learning. Keep Solving. Keep Growing.** 🚀
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/ajitautidev/DSA-LeetCode_Submission/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/ajitautidev/DSA-LeetCode_Submission/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
