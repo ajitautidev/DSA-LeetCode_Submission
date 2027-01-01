@@ -14,14 +14,13 @@ This repository contains my solutions to various LeetCode problems, implemented 
 - Prepare for technical interviews and coding assessments.
 - Maintain consistency in daily coding practice.
 
-## 💻 Languages Used
+### 💻 Languages Used
 
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-
+<img src="https://skillicons.dev/icons?i=java" alt="java"/>
+ 
 ## 📊 Progress Tracking
 
 I continuously update this repository as I solve new problems on LeetCode.
-
 Each solution represents another step towards improving my coding skills and mastering DSA.
 
 ## 🔗 Connect With Me
